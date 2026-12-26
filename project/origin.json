@@ -1,0 +1,27 @@
+{
+  "archive": "CONTINUUM-host-22.zip",
+  "sha256": "27bed80c7ae3432fc10eaf8c4a0cc26a327812815a2beca54964c4dee4057a2f",
+  "source_files": {
+    "strict_host.py": "7dec447f11956c7464f956e0832003c37dacb614eb42d000da1446662e3d7715",
+    "cpu_worker.py": "46776594a1772dffc1fbe068f65948f221383266bd21247e1fcf9a142c691459",
+    "continuum_guard.py": "e560fb18a2af424fea51250f524b363870c33af089b6b2f99daa30da04107195",
+    "continuum_v28.py": "9569cb2324f087c6fe1c5ba8150029218250f0574af59ddd863c59da078f978f",
+    "oracle.py": "7488ee2eaebe2e3bc20a79a858c115457d57b1c4bff92a5924ea3b98dd5f4782",
+    "exercise.py": "798787760880da5b70b7eb52437670000774b01464ea8078d20b01002c88de1b"
+  },
+  "prior": {
+    "Precision-recovery-21.zip": {
+      "sha256": "7aea2a19b50e360f256ed6fae72962430fc2fd780049332fcc82e6a2bd39fbd2",
+      "files": {
+        "continuum_guard.py": "e560fb18a2af424fea51250f524b363870c33af089b6b2f99daa30da04107195",
+        "continuum_v28.py": "9569cb2324f087c6fe1c5ba8150029218250f0574af59ddd863c59da078f978f"
+      }
+    },
+    "CONTINUUM-19.zip": {
+      "sha256": "499384dae98e374aaf7f2e6cefafb82fb55470956422dbfde8caee204b42ecec",
+      "files": {
+        "oracle.py": "7488ee2eaebe2e3bc20a79a858c115457d57b1c4bff92a5924ea3b98dd5f4782"
+      }
+    }
+  }
+}

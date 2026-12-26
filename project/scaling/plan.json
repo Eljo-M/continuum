@@ -1,0 +1,195 @@
+{
+  "id": "continuum-byte-26-v1",
+  "workload": "One next-byte classification for each eight-byte input. No cross-file windows. No generation or attention layers.",
+  "data": {
+    "fit": {
+      "package": "matplotlib",
+      "version": "3.11.2",
+      "files": [
+        {
+          "member": "matplotlib/axes/_axes.py",
+          "length": 372902,
+          "sha256": "f61e1cb43575eca70b01c9c80f16d3015e91a8101fe9ce0cc3fdc3d80441c8a7"
+        },
+        {
+          "member": "matplotlib/axes/_base.py",
+          "length": 197935,
+          "sha256": "ceff4d2fa9bd99eb1451a27812bef343902384dd592a9b8482f31b2eac55f36b"
+        },
+        {
+          "member": "matplotlib/patches.py",
+          "length": 171615,
+          "sha256": "8987faec4f408bcefd3a58ed7598cf043fee91c5d052acb091b6089857abb796"
+        },
+        {
+          "member": "matplotlib/colors.py",
+          "length": 159006,
+          "sha256": "ef4173f9e8310bc75714e32c3855719c27916c6c651b5c94e39f00163842cf04"
+        },
+        {
+          "member": "matplotlib/lines.py",
+          "length": 60047,
+          "sha256": "e928511cec1f9ce19455008c1863d337b0dbd1c71ac2b8d40224c8d5c069e05c"
+        },
+        {
+          "member": "matplotlib/figure.py",
+          "length": 144757,
+          "sha256": "b440ab0a5be03cb39b13529a2fec497d2d96deb083e3e56d6220593e3ec567da"
+        },
+        {
+          "member": "matplotlib/axis.py",
+          "length": 111990,
+          "sha256": "f7bff99d2cffae77e75eea0fb942a2dd0d0fc28c702eccb540691bca736432b0"
+        },
+        {
+          "member": "matplotlib/image.py",
+          "length": 73960,
+          "sha256": "6e1f61a547b371da9bd3b20b65991a90ec73b370504fd4a87d11d1293b2e2a77"
+        },
+        {
+          "member": "matplotlib/collections.py",
+          "length": 103408,
+          "sha256": "c77de7c24ee18353a051ab267965b6b872b01c472849b068be2896c8c3e3a0a2"
+        },
+        {
+          "member": "matplotlib/artist.py",
+          "length": 65786,
+          "sha256": "c55a81d86db60ab7b22fcd6e70401aa84558de5d1ba6e40a16c60f6f1f03be7a"
+        },
+        {
+          "member": "matplotlib/text.py",
+          "length": 81539,
+          "sha256": "0e1f015d7843f27af6cbe909bbce36dc8f602fcf3ae07df6c3e33ae54caf0b9b"
+        },
+        {
+          "member": "matplotlib/legend.py",
+          "length": 56894,
+          "sha256": "17a0bbd32ace3eb8172160eea55fbb3c1492c659d0f805ecf03126ebcb072a44"
+        },
+        {
+          "member": "matplotlib/scale.py",
+          "length": 35495,
+          "sha256": "4800482469b280454eb6e7a48f866ae7b146b27d1395644ffc09df0e91c9d7c1"
+        },
+        {
+          "member": "matplotlib/gridspec.py",
+          "length": 30513,
+          "sha256": "df8395306765d9b93f98d6b2e867836a9b2b0786cf5b39a26103309c4331afde"
+        },
+        {
+          "member": "matplotlib/backend_bases.py",
+          "length": 138490,
+          "sha256": "a2b147fb149d8862fad874991f79a61cf76da3477dfd58af99755a8f9f80c074"
+        }
+      ]
+    },
+    "held_mpl": {
+      "package": "matplotlib",
+      "version": "3.11.2",
+      "files": [
+        {
+          "member": "matplotlib/transforms.py",
+          "length": 102198,
+          "sha256": "109bd2c25aa8395cd25c11a94a3ac78a6f0c6da3db04500f486cc3967a6be0e8"
+        },
+        {
+          "member": "matplotlib/ticker.py",
+          "length": 114435,
+          "sha256": "49d4586a18a4488387411b168d8064bb60e1f59d478e139965e2f7cef509e2ad"
+        }
+      ]
+    },
+    "held_numpy": {
+      "package": "numpy",
+      "version": "2.3.5",
+      "files": [
+        {
+          "member": "numpy/lib/_function_base_impl.py",
+          "length": 196425,
+          "sha256": "0191b2376f44730e0b46e5354cd51c3c2edc5473bdc9ee1b27d15023b9ff1b07"
+        },
+        {
+          "member": "numpy/lib/_npyio_impl.py",
+          "length": 99277,
+          "sha256": "92e71acf00ae7e1e26370102c99c447abc6ca9afc6c50333d6462e65444323cb"
+        }
+      ]
+    }
+  },
+  "split": "File-disjoint fit and two test domains. Normalize CRLF to LF. Use 2048 evenly spaced candidate start indices in each test file from 0 to length-9 inclusive with integer floor. Report exact 8-byte context reuse against sampled fit positions. Pool no held-out decisions in training.",
+  "fit": {
+    "seed": 260041,
+    "steps": 192,
+    "batch": 256,
+    "window": 8,
+    "torch_threads": 2,
+    "torch_interop": 1,
+    "positions": "PCG64(260041) samples global valid starts uniformly with replacement across fit files. Both widths use the same 49152 contexts.",
+    "architecture": "Embedding(256,E), flatten, Linear(8E,H), ReLU, Linear(H,256). All trainable parameters initialized with PyTorch defaults, seed 260041 per model. CPU FP32 AdamW foreach=False, default betas and eps, lr 0.001, weight_decay 0.01, mean cross-entropy. Final step only.",
+    "models": [
+      {
+        "id": "compact",
+        "embedding": 96,
+        "hidden": 3072
+      },
+      {
+        "id": "wide",
+        "embedding": 128,
+        "hidden": 4096
+      }
+    ]
+  },
+  "inference": {
+    "cpu_threads": 1,
+    "interop": 1,
+    "weights": "Pack both matrices using standard CONTINUUM pack_nvfp4 once. Keep embeddings and both biases FP32. Eager and graph use the same immutable plans per model. IEEE input precision. Compare all five paths against independent NumPy-decoded weights and FP64 predictions.",
+    "routes": [
+      "cpu",
+      "dense",
+      "packed",
+      "dense_graph",
+      "packed_graph"
+    ],
+    "batches": [
+      1,
+      64,
+      512
+    ],
+    "holdout_per_domain": 4096,
+    "quality_batch": 512,
+    "unigram": "Laplace-smoothed full training-file byte counts. BPC uses log-softmax in FP64. Accuracy is exact next-byte argmax."
+  },
+  "timing": {
+    "clock": "perf_counter_ns",
+    "min_window_ns": 200000000,
+    "rounds": 10,
+    "warmups": 8,
+    "order": "Five cyclic translations of 0,1,4,2,3 and then the reverse of each. Each route appears twice in each position. One continuous window per route per round, at least 200 ms each. Width order compact, wide. Batch order 1, 64, 512.",
+    "boundary": "Host uint8 tensor to complete contiguous host FP32 logits. Include placement, lookup and dtype conversion, both dense operations, biases, ReLU, graph copy where applicable, transfer back and synchronous availability. No fitting, packing, capture, compilation, warmup, scoring, or telemetry in timed calls.",
+    "inputs": "Cycle through pre-sliced held-out samples in alternating domain order. Start each paired round at batch index (round * 13) modulo the number of batches. Preserve whole windows including stalls, with no exclusions. Check each final timed output against the corresponding correctness reference.",
+    "summary": "Pooled total examples divided by total duration. Median and p95 query microseconds over all observed calls. Report matched window wins and early-vs-late rates."
+  },
+  "gates": {
+    "max_bpc_increase": 0.2,
+    "max_accuracy_drop": 0.025,
+    "min_bpc_gain_over_unigram": 0.2,
+    "max_abs_logit_error": 0.003,
+    "max_payload_fraction": 0.2,
+    "min_graph_packed_contexts_per_second": {
+      "1": 500,
+      "64": 6400,
+      "512": 51200
+    },
+    "min_graph_packed_rate_vs_cpu_at_512": 1.0,
+    "speedup": "Faster only for a named pair with at least 8/10 matched-window wins and pooled ratio above 1.05, in both width profiles. No general speed claim."
+  },
+  "controls": [
+    "wrong file fingerprint",
+    "held-out file reused for training",
+    "out-of-range start or boundary crossing",
+    "one corrupted packed byte",
+    "fabricated speed claim",
+    "missing or truncated timing window",
+    "model or benchmark superiority is never inferred from meeting minimum gates"
+  ]
+}

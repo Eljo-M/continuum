@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "continuum-nvfp4"
+version = "0.24.0rc1"
+description = "Bounded isolated CPU inference and reusable NVFP4 weight plans"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.3.5", "torch==2.11.0+cu128"]
+
+[project.optional-dependencies]
+cuda = ["triton-windows==3.6.0.post26"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["continuum_nvfp4"]

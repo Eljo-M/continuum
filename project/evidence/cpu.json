@@ -1,0 +1,530 @@
+{
+  "arch": "AMD64",
+  "build": {
+    "pip": "25.0.1",
+    "setuptools": "78.1.0",
+    "wheel": "0.48.0"
+  },
+  "dependencies": [
+    "numpy==2.3.5",
+    "torch==2.11.0+cu128"
+  ],
+  "name": "continuum-nvfp4",
+  "python": "3.12.14",
+  "runs": [
+    {
+      "caller_autocast": "bf16",
+      "caller_flushing": true,
+      "caller_settings_unchanged": true,
+      "caller_threads": 2,
+      "counts": {
+        "bounded": 2127,
+        "exact": 49320,
+        "tiny": 144
+      },
+      "installed": true,
+      "mixed_invalid_batch": {
+        "exit": 2,
+        "returned_bytes": 0
+      },
+      "mode": "normal",
+      "report": {
+        "checks": 22,
+        "maxima": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "profile": "windows-x64-cpython312-torch211-cu128-mkl-cpu1",
+        "request": "30e5f06d2dbc82b59f774a1f0c69c128b22b305516d4642f5283949851451ba0",
+        "result": "1a94fb7f29a60f809d3cb7357f94dc1d7688dc267f530d92aa540b38de1bd8d3",
+        "routes": [
+          "dense_fp32",
+          "dense_fp64_tiny"
+        ],
+        "torch": "2.11.0+cu128"
+      },
+      "rows": [
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_input",
+          "m": 3,
+          "n": 4,
+          "sha256": "d7526fb69e767d8aeb8bec4f642d6e03269c0c5a6e8b14e18b989c73fee4760c",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_result",
+          "m": 3,
+          "n": 4,
+          "sha256": "5795ebb244fb0c138fa38e0cd35e98b245d2eda0900b019742981fbda270266b",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_weight",
+          "m": 3,
+          "n": 4,
+          "sha256": "c0e09cc14f67a4ece1af373c2a2bf451af6757fee322a8b1459cbe57542f61d7",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_input",
+          "m": 3,
+          "n": 4,
+          "sha256": "d7526fb69e767d8aeb8bec4f642d6e03269c0c5a6e8b14e18b989c73fee4760c",
+          "weight": "bf16"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_result",
+          "m": 3,
+          "n": 4,
+          "sha256": "5795ebb244fb0c138fa38e0cd35e98b245d2eda0900b019742981fbda270266b",
+          "weight": "bf16"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_weight",
+          "m": 3,
+          "n": 4,
+          "sha256": "c0e09cc14f67a4ece1af373c2a2bf451af6757fee322a8b1459cbe57542f61d7",
+          "weight": "bf16"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_input",
+          "m": 3,
+          "n": 4,
+          "sha256": "d7526fb69e767d8aeb8bec4f642d6e03269c0c5a6e8b14e18b989c73fee4760c",
+          "weight": "fp32"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_result",
+          "m": 3,
+          "n": 4,
+          "sha256": "5795ebb244fb0c138fa38e0cd35e98b245d2eda0900b019742981fbda270266b",
+          "weight": "fp32"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_weight",
+          "m": 3,
+          "n": 4,
+          "sha256": "c0e09cc14f67a4ece1af373c2a2bf451af6757fee322a8b1459cbe57542f61d7",
+          "weight": "fp32"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_input",
+          "m": 3,
+          "n": 4,
+          "sha256": "d7526fb69e767d8aeb8bec4f642d6e03269c0c5a6e8b14e18b989c73fee4760c",
+          "weight": "bf16"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_result",
+          "m": 3,
+          "n": 4,
+          "sha256": "5795ebb244fb0c138fa38e0cd35e98b245d2eda0900b019742981fbda270266b",
+          "weight": "bf16"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_weight",
+          "m": 3,
+          "n": 4,
+          "sha256": "c0e09cc14f67a4ece1af373c2a2bf451af6757fee322a8b1459cbe57542f61d7",
+          "weight": "bf16"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12288,
+          "k": 128,
+          "kind": "integer_oracle",
+          "m": 96,
+          "n": 128,
+          "sha256": "48853dff0ecd42a23501d2b55006af0ce7e5fd2a9827fcf7e3e25bbfa8bdc9f9",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp16",
+          "elements": 12288,
+          "k": 128,
+          "kind": "integer_oracle",
+          "m": 96,
+          "n": 128,
+          "sha256": "d5a58e4b26520f74d3e6d5e8b5075e62149e812d25684809e851f3ef7b105194",
+          "weight": "bf16"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12288,
+          "k": 128,
+          "kind": "integer_oracle",
+          "m": 96,
+          "n": 128,
+          "sha256": "c6919c9fbf8e566ebe44c932547c707e427467ce505f79e96a8588effb7a3f89",
+          "weight": "fp16"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12288,
+          "k": 128,
+          "kind": "integer_oracle",
+          "m": 96,
+          "n": 128,
+          "sha256": "badc2cae95c148de6c4aaec6b5717917a2aef4e21aa81f45998a3b721d151458",
+          "weight": "bf16"
+        },
+        {
+          "activation": "fp32",
+          "elements": 1591,
+          "k": 67,
+          "kind": "fp64_reference",
+          "m": 37,
+          "max_bound_ratio": 0.020325051019136054,
+          "n": 43,
+          "sha256": "c53e6ef54cea83780cafa372f24accd14e41504459bd51b791e8db24cb914505",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp32",
+          "elements": 133,
+          "k": 97,
+          "kind": "fp64_reference",
+          "m": 7,
+          "max_bound_ratio": 0.008360367613223278,
+          "n": 19,
+          "sha256": "5726c602be8e974352306f935186369bd476999c6442aeb1fda34cab477a918e",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp32",
+          "elements": 403,
+          "k": 17,
+          "kind": "fp64_reference",
+          "m": 13,
+          "max_bound_ratio": 0.060302646822237224,
+          "n": 31,
+          "sha256": "687ff03a0903bad8c11a63d1af3bd27c39feb7cdf0a77396d62206dfbb746000",
+          "weight": "fp32"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tensor_input",
+          "m": 3,
+          "n": 4,
+          "sha256": "0737191e74ed99d44276145022aafcc9e28104925d9ef51f7d37a108730ca390",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tensor_result",
+          "m": 3,
+          "n": 4,
+          "sha256": "eaf5cd7dcb786c6995a9ce9422d22509ccf3b1d84ad9e16e439ce1e7cef4f3ac",
+          "weight": "fp16"
+        }
+      ],
+      "scalar_roundtrip_lost_subnormal": true,
+      "tensor_output_independent": true,
+      "tensor_rejections": 6,
+      "tensor_snapshots": 2,
+      "version": "0.24.0rc1",
+      "wire_rejections": 3
+    },
+    {
+      "caller_autocast": "bf16",
+      "caller_flushing": true,
+      "caller_settings_unchanged": true,
+      "caller_threads": 2,
+      "counts": {
+        "bounded": 2127,
+        "exact": 49320,
+        "tiny": 144
+      },
+      "installed": true,
+      "mixed_invalid_batch": {
+        "exit": 2,
+        "returned_bytes": 0
+      },
+      "mode": "optimized",
+      "report": {
+        "checks": 22,
+        "maxima": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "profile": "windows-x64-cpython312-torch211-cu128-mkl-cpu1",
+        "request": "30e5f06d2dbc82b59f774a1f0c69c128b22b305516d4642f5283949851451ba0",
+        "result": "1a94fb7f29a60f809d3cb7357f94dc1d7688dc267f530d92aa540b38de1bd8d3",
+        "routes": [
+          "dense_fp32",
+          "dense_fp64_tiny"
+        ],
+        "torch": "2.11.0+cu128"
+      },
+      "rows": [
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_input",
+          "m": 3,
+          "n": 4,
+          "sha256": "d7526fb69e767d8aeb8bec4f642d6e03269c0c5a6e8b14e18b989c73fee4760c",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_result",
+          "m": 3,
+          "n": 4,
+          "sha256": "5795ebb244fb0c138fa38e0cd35e98b245d2eda0900b019742981fbda270266b",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_weight",
+          "m": 3,
+          "n": 4,
+          "sha256": "c0e09cc14f67a4ece1af373c2a2bf451af6757fee322a8b1459cbe57542f61d7",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_input",
+          "m": 3,
+          "n": 4,
+          "sha256": "d7526fb69e767d8aeb8bec4f642d6e03269c0c5a6e8b14e18b989c73fee4760c",
+          "weight": "bf16"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_result",
+          "m": 3,
+          "n": 4,
+          "sha256": "5795ebb244fb0c138fa38e0cd35e98b245d2eda0900b019742981fbda270266b",
+          "weight": "bf16"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_weight",
+          "m": 3,
+          "n": 4,
+          "sha256": "c0e09cc14f67a4ece1af373c2a2bf451af6757fee322a8b1459cbe57542f61d7",
+          "weight": "bf16"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_input",
+          "m": 3,
+          "n": 4,
+          "sha256": "d7526fb69e767d8aeb8bec4f642d6e03269c0c5a6e8b14e18b989c73fee4760c",
+          "weight": "fp32"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_result",
+          "m": 3,
+          "n": 4,
+          "sha256": "5795ebb244fb0c138fa38e0cd35e98b245d2eda0900b019742981fbda270266b",
+          "weight": "fp32"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_weight",
+          "m": 3,
+          "n": 4,
+          "sha256": "c0e09cc14f67a4ece1af373c2a2bf451af6757fee322a8b1459cbe57542f61d7",
+          "weight": "fp32"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_input",
+          "m": 3,
+          "n": 4,
+          "sha256": "d7526fb69e767d8aeb8bec4f642d6e03269c0c5a6e8b14e18b989c73fee4760c",
+          "weight": "bf16"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_result",
+          "m": 3,
+          "n": 4,
+          "sha256": "5795ebb244fb0c138fa38e0cd35e98b245d2eda0900b019742981fbda270266b",
+          "weight": "bf16"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tiny_weight",
+          "m": 3,
+          "n": 4,
+          "sha256": "c0e09cc14f67a4ece1af373c2a2bf451af6757fee322a8b1459cbe57542f61d7",
+          "weight": "bf16"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12288,
+          "k": 128,
+          "kind": "integer_oracle",
+          "m": 96,
+          "n": 128,
+          "sha256": "48853dff0ecd42a23501d2b55006af0ce7e5fd2a9827fcf7e3e25bbfa8bdc9f9",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp16",
+          "elements": 12288,
+          "k": 128,
+          "kind": "integer_oracle",
+          "m": 96,
+          "n": 128,
+          "sha256": "d5a58e4b26520f74d3e6d5e8b5075e62149e812d25684809e851f3ef7b105194",
+          "weight": "bf16"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12288,
+          "k": 128,
+          "kind": "integer_oracle",
+          "m": 96,
+          "n": 128,
+          "sha256": "c6919c9fbf8e566ebe44c932547c707e427467ce505f79e96a8588effb7a3f89",
+          "weight": "fp16"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12288,
+          "k": 128,
+          "kind": "integer_oracle",
+          "m": 96,
+          "n": 128,
+          "sha256": "badc2cae95c148de6c4aaec6b5717917a2aef4e21aa81f45998a3b721d151458",
+          "weight": "bf16"
+        },
+        {
+          "activation": "fp32",
+          "elements": 1591,
+          "k": 67,
+          "kind": "fp64_reference",
+          "m": 37,
+          "max_bound_ratio": 0.020325051019136054,
+          "n": 43,
+          "sha256": "c53e6ef54cea83780cafa372f24accd14e41504459bd51b791e8db24cb914505",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp32",
+          "elements": 133,
+          "k": 97,
+          "kind": "fp64_reference",
+          "m": 7,
+          "max_bound_ratio": 0.008360367613223278,
+          "n": 19,
+          "sha256": "5726c602be8e974352306f935186369bd476999c6442aeb1fda34cab477a918e",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp32",
+          "elements": 403,
+          "k": 17,
+          "kind": "fp64_reference",
+          "m": 13,
+          "max_bound_ratio": 0.060302646822237224,
+          "n": 31,
+          "sha256": "687ff03a0903bad8c11a63d1af3bd27c39feb7cdf0a77396d62206dfbb746000",
+          "weight": "fp32"
+        },
+        {
+          "activation": "bf16",
+          "elements": 12,
+          "k": 16,
+          "kind": "tensor_input",
+          "m": 3,
+          "n": 4,
+          "sha256": "0737191e74ed99d44276145022aafcc9e28104925d9ef51f7d37a108730ca390",
+          "weight": "fp32"
+        },
+        {
+          "activation": "fp32",
+          "elements": 12,
+          "k": 16,
+          "kind": "tensor_result",
+          "m": 3,
+          "n": 4,
+          "sha256": "eaf5cd7dcb786c6995a9ce9422d22509ccf3b1d84ad9e16e439ce1e7cef4f3ac",
+          "weight": "fp16"
+        }
+      ],
+      "scalar_roundtrip_lost_subnormal": true,
+      "tensor_output_independent": true,
+      "tensor_rejections": 6,
+      "tensor_snapshots": 2,
+      "version": "0.24.0rc1",
+      "wire_rejections": 3
+    }
+  ],
+  "system": "Windows",
+  "version": "0.24.0rc1",
+  "wheel": "continuum_nvfp4-0.24.0rc1-py3-none-any.whl",
+  "wheel_sha256": "6fddacc91efd56622ab239237c8a512cc0e3ad16548fa8f39e3b993a37311d92"
+}

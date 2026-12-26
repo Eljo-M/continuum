@@ -1,0 +1,780 @@
+{
+  "wheels": {
+    "continuum_nvfp4-0.24.0rc1-py3-none-any.whl": "6fddacc91efd56622ab239237c8a512cc0e3ad16548fa8f39e3b993a37311d92",
+    "hive_mailbox-0.26.0rc2-py3-none-any.whl": "97f7daf0f9961748676bd19643740f279cfaf982b78564eed23bc86e8fcfd27f",
+    "kestrel_batch-0.1.0rc2-py3-none-any.whl": "ae0f77a175286e3e7c0016958f819bb2723bd112137aa39d180e4eb59ebee756",
+    "latticeir_fixed-0.1.0rc4-py3-none-any.whl": "94d6b803f7ed9abe0e6abc11ca4e7be02e5107d4ab32e9ecc02bf6d8d7b82f7e"
+  },
+  "reports": [
+    {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "gpu": {
+        "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "torch": "2.11.0+cu128",
+        "python": "3.12.14",
+        "numpy": "2.3.5",
+        "backend": "triton",
+        "shape": [
+          1024,
+          512,
+          33
+        ],
+        "frames": 16,
+        "selection": 128,
+        "routes": [
+          {
+            "compact": false,
+            "method": "update_many",
+            "sha256": [
+              "156022755d1d4f482991f640921211d4b2dd50b8f6f9b2e3335b539c896b5dee",
+              "8b36903de327057c3aa6e3e92b100821297025da25248cc3fc33855e25b450e8",
+              "ce417d440f7b9399ea31155223d59b4f18c7501c79c57f02fd8f3bd21966bb2c",
+              "c44039ea2aa0e2a1834e7ecf6e6dcba91867181bc47cc5f738814b9eec17886d",
+              "53297909c07d012585b8d86d34196541775b202920f28ee4556ccd91e634cd59"
+            ]
+          },
+          {
+            "compact": false,
+            "method": "update_latest",
+            "sha256": [
+              "156022755d1d4f482991f640921211d4b2dd50b8f6f9b2e3335b539c896b5dee",
+              "8b36903de327057c3aa6e3e92b100821297025da25248cc3fc33855e25b450e8",
+              "ce417d440f7b9399ea31155223d59b4f18c7501c79c57f02fd8f3bd21966bb2c",
+              "c44039ea2aa0e2a1834e7ecf6e6dcba91867181bc47cc5f738814b9eec17886d",
+              "53297909c07d012585b8d86d34196541775b202920f28ee4556ccd91e634cd59"
+            ]
+          },
+          {
+            "compact": true,
+            "method": "update_many",
+            "sha256": [
+              "156022755d1d4f482991f640921211d4b2dd50b8f6f9b2e3335b539c896b5dee",
+              "8b36903de327057c3aa6e3e92b100821297025da25248cc3fc33855e25b450e8",
+              "ce417d440f7b9399ea31155223d59b4f18c7501c79c57f02fd8f3bd21966bb2c",
+              "c44039ea2aa0e2a1834e7ecf6e6dcba91867181bc47cc5f738814b9eec17886d",
+              "53297909c07d012585b8d86d34196541775b202920f28ee4556ccd91e634cd59"
+            ]
+          },
+          {
+            "compact": true,
+            "method": "update_latest",
+            "sha256": [
+              "156022755d1d4f482991f640921211d4b2dd50b8f6f9b2e3335b539c896b5dee",
+              "8b36903de327057c3aa6e3e92b100821297025da25248cc3fc33855e25b450e8",
+              "ce417d440f7b9399ea31155223d59b4f18c7501c79c57f02fd8f3bd21966bb2c",
+              "c44039ea2aa0e2a1834e7ecf6e6dcba91867181bc47cc5f738814b9eec17886d",
+              "53297909c07d012585b8d86d34196541775b202920f28ee4556ccd91e634cd59"
+            ]
+          }
+        ],
+        "inputs_refused": 20,
+        "post_write_values": 2097152,
+        "row_values": 4194304,
+        "final_values": 270336
+      },
+      "consumer": {
+        "boundaries": {
+          "after_release": [
+            "after_release",
+            74,
+            1,
+            33424355,
+            1,
+            0
+          ],
+          "drain": "DRAIN_TIMEOUT",
+          "exhausted": "EXHAUSTED_UNKNOWN",
+          "expired": "UNKNOWN_EXPIRED",
+          "explicit": "LOCAL_DATA",
+          "mixed": {
+            "amounts": [
+              33424355
+            ],
+            "applied": 1,
+            "cancelled": 1,
+            "closed": true,
+            "count": 1,
+            "next_id": 2,
+            "order": [
+              0
+            ],
+            "queued_bytes": 0,
+            "released": 1,
+            "total": 33424355
+          },
+          "paused": [
+            "PAUSED",
+            "PAUSED"
+          ]
+        },
+        "delivery": {
+          "attempts": 3,
+          "consumed": [
+            "REPLAYED",
+            "APPLIED"
+          ],
+          "crashes": [
+            [
+              "before_effect_commit",
+              71,
+              0,
+              0,
+              0,
+              262144
+            ],
+            [
+              "after_effect_commit",
+              72,
+              1,
+              33424355,
+              0,
+              262144
+            ]
+          ],
+          "final": {
+            "amounts": [
+              33424355,
+              33445567
+            ],
+            "applied": 2,
+            "cancelled": 0,
+            "closed": true,
+            "count": 2,
+            "next_id": 2,
+            "order": [
+              0,
+              1
+            ],
+            "queued_bytes": 0,
+            "released": 2,
+            "total": 66869922
+          },
+          "premature": "AWAITING_SENDER",
+          "slow_ms": 75,
+          "steps": [
+            [
+              "COMMITTED",
+              1,
+              1,
+              "ACK"
+            ],
+            [
+              "CAPACITY_TIMEOUT",
+              1,
+              1,
+              "CAPACITY"
+            ],
+            [
+              "CAPACITY_TIMEOUT",
+              1,
+              1,
+              "CAPACITY"
+            ],
+            [
+              "UNKNOWN",
+              1,
+              2,
+              null
+            ],
+            [
+              "UNKNOWN",
+              1,
+              2,
+              null
+            ],
+            [
+              "COMMITTED",
+              2,
+              3,
+              "DUPLICATE"
+            ]
+          ],
+          "stops": [
+            "CLOSED",
+            "CLOSED"
+          ]
+        },
+        "installed": true,
+        "last_epoch": {
+          "cancelled_while_full": "CANCELLED",
+          "duplicate": [
+            2,
+            "DUPLICATE"
+          ],
+          "final": {
+            "amounts": [
+              33424355,
+              33445567
+            ],
+            "applied": 2,
+            "cancelled": 1,
+            "closed": true,
+            "count": 2,
+            "next_id": 3,
+            "order": [
+              0,
+              1
+            ],
+            "queued_bytes": 0,
+            "released": 2,
+            "total": 66869922
+          },
+          "first": "COMMITTED",
+          "full": "CAPACITY_TIMEOUT",
+          "resumed": "COMMITTED",
+          "retry": [
+            2,
+            "ACK"
+          ],
+          "retry_final": {
+            "amounts": [
+              33424355,
+              33445567
+            ],
+            "applied": 2,
+            "cancelled": 0,
+            "closed": true,
+            "count": 2,
+            "next_id": 2,
+            "order": [
+              0,
+              1
+            ],
+            "queued_bytes": 0,
+            "released": 2,
+            "total": 66869922
+          },
+          "retry_wait": "CAPACITY_TIMEOUT",
+          "unspent_epoch": 0
+        },
+        "mode": "normal",
+        "refused": [
+          "wrong sender path",
+          "missing effect store",
+          "missing receipt",
+          "wrong identity",
+          "changed tally",
+          "changed effect and tally",
+          "altered stop",
+          "wrong binding"
+        ],
+        "retirement_damage": [
+          {
+            "payload_sha256": "f3362c1abef525fe5f8470f1feddf70b8203d4cf3d5b87c21431e21448634bc7",
+            "queued_bytes": 262144,
+            "released": 0,
+            "reopen": "REFUSED",
+            "replay": false
+          },
+          {
+            "payload_sha256": "f3362c1abef525fe5f8470f1feddf70b8203d4cf3d5b87c21431e21448634bc7",
+            "queued_bytes": 262144,
+            "released": 0,
+            "reopen": "REFUSED",
+            "replay": true
+          }
+        ],
+        "sustained": {
+          "capacity_retries": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11
+          ],
+          "delay_ms": 75,
+          "elapsed_ns": 1524656200,
+          "final": {
+            "amounts": [
+              33424355,
+              33445567,
+              33312024,
+              33425493,
+              33381451,
+              33367347,
+              33528746,
+              33436890,
+              33373425,
+              33374825
+            ],
+            "applied": 10,
+            "cancelled": 2,
+            "closed": true,
+            "count": 10,
+            "next_id": 12,
+            "order": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11
+            ],
+            "queued_bytes": 0,
+            "released": 10,
+            "total": 334070123
+          },
+          "floor": 8,
+          "payload_bytes": 2621440,
+          "payload_mib_s": 1.6397,
+          "reservations": [
+            [
+              0,
+              1,
+              "ACK"
+            ],
+            [
+              1,
+              2,
+              "ACK"
+            ],
+            [
+              2,
+              2,
+              "ACK"
+            ],
+            [
+              3,
+              1,
+              "CANCELLED"
+            ],
+            [
+              4,
+              2,
+              "ACK"
+            ],
+            [
+              5,
+              2,
+              "ACK"
+            ],
+            [
+              6,
+              2,
+              "ACK"
+            ],
+            [
+              7,
+              2,
+              "ACK"
+            ],
+            [
+              8,
+              1,
+              "CANCELLED"
+            ],
+            [
+              9,
+              2,
+              "ACK"
+            ],
+            [
+              10,
+              2,
+              "ACK"
+            ],
+            [
+              11,
+              2,
+              "ACK"
+            ]
+          ]
+        },
+        "version": "0.26.0rc2"
+      }
+    },
+    {
+      "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "gpu": {
+        "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "torch": "2.11.0+cu128",
+        "python": "3.12.14",
+        "numpy": "2.3.5",
+        "backend": "triton",
+        "shape": [
+          1024,
+          512,
+          33
+        ],
+        "frames": 16,
+        "selection": 128,
+        "routes": [
+          {
+            "compact": false,
+            "method": "update_many",
+            "sha256": [
+              "156022755d1d4f482991f640921211d4b2dd50b8f6f9b2e3335b539c896b5dee",
+              "8b36903de327057c3aa6e3e92b100821297025da25248cc3fc33855e25b450e8",
+              "ce417d440f7b9399ea31155223d59b4f18c7501c79c57f02fd8f3bd21966bb2c",
+              "c44039ea2aa0e2a1834e7ecf6e6dcba91867181bc47cc5f738814b9eec17886d",
+              "53297909c07d012585b8d86d34196541775b202920f28ee4556ccd91e634cd59"
+            ]
+          },
+          {
+            "compact": false,
+            "method": "update_latest",
+            "sha256": [
+              "156022755d1d4f482991f640921211d4b2dd50b8f6f9b2e3335b539c896b5dee",
+              "8b36903de327057c3aa6e3e92b100821297025da25248cc3fc33855e25b450e8",
+              "ce417d440f7b9399ea31155223d59b4f18c7501c79c57f02fd8f3bd21966bb2c",
+              "c44039ea2aa0e2a1834e7ecf6e6dcba91867181bc47cc5f738814b9eec17886d",
+              "53297909c07d012585b8d86d34196541775b202920f28ee4556ccd91e634cd59"
+            ]
+          },
+          {
+            "compact": true,
+            "method": "update_many",
+            "sha256": [
+              "156022755d1d4f482991f640921211d4b2dd50b8f6f9b2e3335b539c896b5dee",
+              "8b36903de327057c3aa6e3e92b100821297025da25248cc3fc33855e25b450e8",
+              "ce417d440f7b9399ea31155223d59b4f18c7501c79c57f02fd8f3bd21966bb2c",
+              "c44039ea2aa0e2a1834e7ecf6e6dcba91867181bc47cc5f738814b9eec17886d",
+              "53297909c07d012585b8d86d34196541775b202920f28ee4556ccd91e634cd59"
+            ]
+          },
+          {
+            "compact": true,
+            "method": "update_latest",
+            "sha256": [
+              "156022755d1d4f482991f640921211d4b2dd50b8f6f9b2e3335b539c896b5dee",
+              "8b36903de327057c3aa6e3e92b100821297025da25248cc3fc33855e25b450e8",
+              "ce417d440f7b9399ea31155223d59b4f18c7501c79c57f02fd8f3bd21966bb2c",
+              "c44039ea2aa0e2a1834e7ecf6e6dcba91867181bc47cc5f738814b9eec17886d",
+              "53297909c07d012585b8d86d34196541775b202920f28ee4556ccd91e634cd59"
+            ]
+          }
+        ],
+        "inputs_refused": 20,
+        "post_write_values": 2097152,
+        "row_values": 4194304,
+        "final_values": 270336
+      },
+      "consumer": {
+        "boundaries": {
+          "after_release": [
+            "after_release",
+            74,
+            1,
+            33424355,
+            1,
+            0
+          ],
+          "drain": "DRAIN_TIMEOUT",
+          "exhausted": "EXHAUSTED_UNKNOWN",
+          "expired": "UNKNOWN_EXPIRED",
+          "explicit": "LOCAL_DATA",
+          "mixed": {
+            "amounts": [
+              33424355
+            ],
+            "applied": 1,
+            "cancelled": 1,
+            "closed": true,
+            "count": 1,
+            "next_id": 2,
+            "order": [
+              0
+            ],
+            "queued_bytes": 0,
+            "released": 1,
+            "total": 33424355
+          },
+          "paused": [
+            "PAUSED",
+            "PAUSED"
+          ]
+        },
+        "delivery": {
+          "attempts": 3,
+          "consumed": [
+            "REPLAYED",
+            "APPLIED"
+          ],
+          "crashes": [
+            [
+              "before_effect_commit",
+              71,
+              0,
+              0,
+              0,
+              262144
+            ],
+            [
+              "after_effect_commit",
+              72,
+              1,
+              33424355,
+              0,
+              262144
+            ]
+          ],
+          "final": {
+            "amounts": [
+              33424355,
+              33445567
+            ],
+            "applied": 2,
+            "cancelled": 0,
+            "closed": true,
+            "count": 2,
+            "next_id": 2,
+            "order": [
+              0,
+              1
+            ],
+            "queued_bytes": 0,
+            "released": 2,
+            "total": 66869922
+          },
+          "premature": "AWAITING_SENDER",
+          "slow_ms": 75,
+          "steps": [
+            [
+              "COMMITTED",
+              1,
+              1,
+              "ACK"
+            ],
+            [
+              "CAPACITY_TIMEOUT",
+              1,
+              1,
+              "CAPACITY"
+            ],
+            [
+              "CAPACITY_TIMEOUT",
+              1,
+              1,
+              "CAPACITY"
+            ],
+            [
+              "UNKNOWN",
+              1,
+              2,
+              null
+            ],
+            [
+              "UNKNOWN",
+              1,
+              2,
+              null
+            ],
+            [
+              "COMMITTED",
+              2,
+              3,
+              "DUPLICATE"
+            ]
+          ],
+          "stops": [
+            "CLOSED",
+            "CLOSED"
+          ]
+        },
+        "installed": true,
+        "last_epoch": {
+          "cancelled_while_full": "CANCELLED",
+          "duplicate": [
+            2,
+            "DUPLICATE"
+          ],
+          "final": {
+            "amounts": [
+              33424355,
+              33445567
+            ],
+            "applied": 2,
+            "cancelled": 1,
+            "closed": true,
+            "count": 2,
+            "next_id": 3,
+            "order": [
+              0,
+              1
+            ],
+            "queued_bytes": 0,
+            "released": 2,
+            "total": 66869922
+          },
+          "first": "COMMITTED",
+          "full": "CAPACITY_TIMEOUT",
+          "resumed": "COMMITTED",
+          "retry": [
+            2,
+            "ACK"
+          ],
+          "retry_final": {
+            "amounts": [
+              33424355,
+              33445567
+            ],
+            "applied": 2,
+            "cancelled": 0,
+            "closed": true,
+            "count": 2,
+            "next_id": 2,
+            "order": [
+              0,
+              1
+            ],
+            "queued_bytes": 0,
+            "released": 2,
+            "total": 66869922
+          },
+          "retry_wait": "CAPACITY_TIMEOUT",
+          "unspent_epoch": 0
+        },
+        "mode": "optimized",
+        "refused": [
+          "wrong sender path",
+          "missing effect store",
+          "missing receipt",
+          "wrong identity",
+          "changed tally",
+          "changed effect and tally",
+          "altered stop",
+          "wrong binding"
+        ],
+        "retirement_damage": [
+          {
+            "payload_sha256": "f3362c1abef525fe5f8470f1feddf70b8203d4cf3d5b87c21431e21448634bc7",
+            "queued_bytes": 262144,
+            "released": 0,
+            "reopen": "REFUSED",
+            "replay": false
+          },
+          {
+            "payload_sha256": "f3362c1abef525fe5f8470f1feddf70b8203d4cf3d5b87c21431e21448634bc7",
+            "queued_bytes": 262144,
+            "released": 0,
+            "reopen": "REFUSED",
+            "replay": true
+          }
+        ],
+        "sustained": {
+          "capacity_retries": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10,
+            11
+          ],
+          "delay_ms": 75,
+          "elapsed_ns": 1459774300,
+          "final": {
+            "amounts": [
+              33424355,
+              33445567,
+              33312024,
+              33425493,
+              33381451,
+              33367347,
+              33528746,
+              33436890,
+              33373425,
+              33374825
+            ],
+            "applied": 10,
+            "cancelled": 2,
+            "closed": true,
+            "count": 10,
+            "next_id": 12,
+            "order": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              9,
+              10,
+              11
+            ],
+            "queued_bytes": 0,
+            "released": 10,
+            "total": 334070123
+          },
+          "floor": 8,
+          "payload_bytes": 2621440,
+          "payload_mib_s": 1.7126,
+          "reservations": [
+            [
+              0,
+              1,
+              "ACK"
+            ],
+            [
+              1,
+              2,
+              "ACK"
+            ],
+            [
+              2,
+              2,
+              "ACK"
+            ],
+            [
+              3,
+              1,
+              "CANCELLED"
+            ],
+            [
+              4,
+              2,
+              "ACK"
+            ],
+            [
+              5,
+              2,
+              "ACK"
+            ],
+            [
+              6,
+              2,
+              "ACK"
+            ],
+            [
+              7,
+              2,
+              "ACK"
+            ],
+            [
+              8,
+              1,
+              "CANCELLED"
+            ],
+            [
+              9,
+              2,
+              "ACK"
+            ],
+            [
+              10,
+              2,
+              "ACK"
+            ],
+            [
+              11,
+              2,
+              "ACK"
+            ]
+          ]
+        },
+        "version": "0.26.0rc2"
+      }
+    }
+  ]
+}

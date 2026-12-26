@@ -1,0 +1,365 @@
+{
+  "accelerator": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "anchor_sha256": "8be435d61ce88523f3a9e8dcffced4fee36ad4a98681fc0fac0faa20ba31b835",
+  "arch": "AMD64",
+  "bands": {
+    "cpu_fp32": [
+      {
+        "count": 1280,
+        "max_abs": 26.28424072265625,
+        "sae": 7238.126068115234,
+        "sse": 66281.59568242636,
+        "within5": 678
+      },
+      {
+        "count": 1280,
+        "max_abs": 24.487701416015625,
+        "sae": 5979.55419921875,
+        "sse": 49306.80755826458,
+        "within5": 816
+      },
+      {
+        "count": 1280,
+        "max_abs": 28.995330810546875,
+        "sae": 6904.302917480469,
+        "sse": 63182.55083384551,
+        "within5": 722
+      },
+      {
+        "count": 1280,
+        "max_abs": 34.525421142578125,
+        "sae": 6887.23649597168,
+        "sse": 61672.95728142164,
+        "within5": 712
+      },
+      {
+        "count": 960,
+        "max_abs": 18.6561279296875,
+        "sae": 4052.350570678711,
+        "sse": 28316.474330446916,
+        "within5": 627
+      }
+    ],
+    "cuda_fp32": [
+      {
+        "count": 1280,
+        "max_abs": 26.28424072265625,
+        "sae": 7238.1259765625,
+        "sse": 66281.5944488626,
+        "within5": 678
+      },
+      {
+        "count": 1280,
+        "max_abs": 24.487701416015625,
+        "sae": 5979.554046630859,
+        "sse": 49306.80686389934,
+        "within5": 816
+      },
+      {
+        "count": 1280,
+        "max_abs": 28.995330810546875,
+        "sae": 6904.302581787109,
+        "sse": 63182.546199328266,
+        "within5": 722
+      },
+      {
+        "count": 1280,
+        "max_abs": 34.525421142578125,
+        "sae": 6887.236541748047,
+        "sse": 61672.95968799712,
+        "within5": 712
+      },
+      {
+        "count": 960,
+        "max_abs": 18.6561279296875,
+        "sae": 4052.3504333496094,
+        "sse": 28316.474468601402,
+        "within5": 627
+      }
+    ],
+    "cuda_packed": [
+      {
+        "count": 1280,
+        "max_abs": 26.24688720703125,
+        "sae": 7319.785827636719,
+        "sse": 68055.61707515456,
+        "within5": 670
+      },
+      {
+        "count": 1280,
+        "max_abs": 24.27923583984375,
+        "sae": 6048.319732666016,
+        "sse": 50238.300731369294,
+        "within5": 805
+      },
+      {
+        "count": 1280,
+        "max_abs": 29.492431640625,
+        "sae": 6925.19189453125,
+        "sse": 63455.880456492305,
+        "within5": 716
+      },
+      {
+        "count": 1280,
+        "max_abs": 34.038665771484375,
+        "sae": 6915.81005859375,
+        "sse": 61931.817571058404,
+        "within5": 709
+      },
+      {
+        "count": 960,
+        "max_abs": 18.68267822265625,
+        "sae": 4052.5938110351562,
+        "sse": 28444.040610817727,
+        "within5": 626
+      }
+    ],
+    "four_corner": [
+      {
+        "count": 1280,
+        "max_abs": 31.75,
+        "sae": 9826.5,
+        "sse": 121305.625,
+        "within5": 550
+      },
+      {
+        "count": 1280,
+        "max_abs": 25.25,
+        "sae": 7284.0,
+        "sse": 71315.75,
+        "within5": 708
+      },
+      {
+        "count": 1280,
+        "max_abs": 36.75,
+        "sae": 8566.75,
+        "sse": 94335.1875,
+        "within5": 594
+      },
+      {
+        "count": 1280,
+        "max_abs": 38.25,
+        "sae": 8657.75,
+        "sse": 92695.3125,
+        "within5": 588
+      },
+      {
+        "count": 960,
+        "max_abs": 22.75,
+        "sae": 4739.25,
+        "sse": 38621.9375,
+        "within5": 573
+      }
+    ]
+  },
+  "capability": [
+    12,
+    0
+  ],
+  "controls": {
+    "altered_prediction_max_abs": 0.9999999329447746,
+    "buffer_rejected": true,
+    "data_fingerprint_rejected": true,
+    "overlap_rejected": true,
+    "plan_fingerprint_rejected": true,
+    "shifted_prediction_rmse": 126.46403982804534,
+    "slow_median_rejected": true
+  },
+  "cuda": "12.8",
+  "data_sha256": "d493f50a33e82a4420494c54d1fca1539d177bdc27ab190bc5fe6e92f62fb637",
+  "encoding": {
+    "backend": "triton",
+    "decoded_sha256": "e67a528232f769b61966998b538880f9a1f20e0144ea2bdf0dd381674abe5ec5",
+    "dense_bytes": 1600,
+    "packed_bytes": 229,
+    "scalar_encoding_equal": true,
+    "sha256": "72d3af23046ca44b0accc6edf886d5d879169d6daaebe94c4dd5ebb11ac5bf97"
+  },
+  "fit_lambda": 69647.70060800001,
+  "holdout_count": 380,
+  "max_abs_vs_reference": {
+    "cpu_fp32": 3.298709168575442e-05,
+    "cuda_fp32": 3.298709168575442e-05,
+    "cuda_packed": 3.189202402609226e-05
+  },
+  "mode": "normal",
+  "numpy": "2.3.5",
+  "package": "0.24.0rc1",
+  "plan_sha256": "cc4f795d7c2ce561496e2682eba63624d830f4a364a04ca79ef3f9cf0e075877",
+  "prediction_sha256": {
+    "cpu_fp32": "9e777a24f8d444f4dbf3e8bc52315a1ab1e91847eb72ab4cfb9e8f871def6e92",
+    "cuda_fp32": "8c3989566ee6053582b8ffc01d1d8878e3e5a768072e89df74d448f5509bfd6d",
+    "cuda_packed": "e3bf172581e0b544344523835af0990ed1e05265a53d4129d44755eef601d108"
+  },
+  "python": "3.12.14",
+  "summary": {
+    "all_gates": true,
+    "faster_than_both": false,
+    "gates": {
+      "absolute_throughput": true,
+      "packed_hit_delta": true,
+      "packed_rmse_vs_baseline": true,
+      "packed_rmse_vs_fp32": true,
+      "reference_agreement": true,
+      "relative_throughput": true
+    },
+    "hit_fraction_delta": -0.004769736842105243,
+    "median_rate_ratios": {
+      "cpu_fp32": 0.4499151103565365,
+      "cuda_fp32": 0.8792444821731749
+    },
+    "packed_rmse_ratio_vs_baseline": 0.8065929233384028,
+    "packed_rmse_ratio_vs_fp32": 1.0062412578293516,
+    "paired_wins": {
+      "cpu_fp32": 0,
+      "cuda_fp32": 4
+    },
+    "quality": {
+      "cpu_fp32": {
+        "mae": 5.108810896622507,
+        "rmse": 6.648609689527956,
+        "within5": 0.584703947368421
+      },
+      "cuda_fp32": {
+        "mae": 5.10881078619706,
+        "rmse": 6.64860963983271,
+        "within5": 0.584703947368421
+      },
+      "cuda_packed": {
+        "mae": 5.141727191523501,
+        "rmse": 6.690105326801619,
+        "within5": 0.5799342105263158
+      },
+      "four_corner": {
+        "mae": 6.426685855263158,
+        "rmse": 8.294277241005265,
+        "within5": 0.4955592105263158
+      }
+    },
+    "throughput": {
+      "cpu_fp32": {
+        "cells_per_second": 57358490.56603774,
+        "median_us": 106.0,
+        "p95_us": 125.7
+      },
+      "cuda_fp32": {
+        "cells_per_second": 29350712.044412263,
+        "median_us": 207.15,
+        "p95_us": 298.1
+      },
+      "cuda_packed": {
+        "cells_per_second": 25806451.612903226,
+        "median_us": 235.6,
+        "p95_us": 277.9
+      }
+    }
+  },
+  "system": "Windows",
+  "target_sha256": "2cc708b3c689591023c2554aa8542ace9851c338648e39615b99d906dfe2f059",
+  "timings_ns": {
+    "cpu_fp32": [
+      166100,
+      116400,
+      107200,
+      107700,
+      106400,
+      104100,
+      90900,
+      106600,
+      103600,
+      119000,
+      104600,
+      106000,
+      92100,
+      125700,
+      108000,
+      106000,
+      103300,
+      111200,
+      95400,
+      107400,
+      104800,
+      106500,
+      103900,
+      105100,
+      91600,
+      105800,
+      107700,
+      107700,
+      104500,
+      104100
+    ],
+    "cuda_fp32": [
+      298100,
+      222500,
+      177400,
+      223600,
+      199100,
+      166900,
+      192100,
+      212200,
+      188400,
+      179400,
+      221800,
+      214400,
+      217500,
+      197700,
+      180300,
+      178400,
+      202100,
+      166900,
+      177100,
+      228900,
+      170900,
+      167100,
+      229700,
+      195200,
+      246200,
+      236400,
+      309200,
+      218500,
+      220000,
+      230300
+    ],
+    "cuda_packed": [
+      241400,
+      244300,
+      277900,
+      214900,
+      242400,
+      227300,
+      226200,
+      232000,
+      235700,
+      234900,
+      237600,
+      252300,
+      226600,
+      235500,
+      239200,
+      214800,
+      207400,
+      225800,
+      262500,
+      254100,
+      242300,
+      221700,
+      259400,
+      213500,
+      416500,
+      239600,
+      266400,
+      225400,
+      230900,
+      225100
+    ]
+  },
+  "torch": "2.11.0+cu128",
+  "torch_threads": [
+    1,
+    1
+  ],
+  "train_count": 1254,
+  "weight_sha256": "526138fecd1eef7104b35490a9f06beda8bac7b36fc665d238600d3e425362a1",
+  "wheel_sha256": "6fddacc91efd56622ab239237c8a512cc0e3ad16548fa8f39e3b993a37311d92"
+}

@@ -1,0 +1,15 @@
+{
+  "matching_regions": 20,
+  "matching_weights": true,
+  "matching_wire": true,
+  "reference_rmse": {
+    "cpu_fp32": 6.6486095506636875,
+    "cuda_fp32": 6.6486095506636875,
+    "cuda_packed": 6.690105227501921,
+    "four_corner": 8.294277241005265
+  },
+  "test_patches": 380,
+  "training_patches": 1254,
+  "weight_count": 400,
+  "wire_bytes": 229
+}

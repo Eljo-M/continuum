@@ -1,0 +1,53 @@
+{
+  "arch": "AMD64",
+  "build": {
+    "pip": "25.0.1",
+    "setuptools": "78.1.0",
+    "wheel": "0.48.0"
+  },
+  "dependencies": [
+    "numpy==2.3.5",
+    "torch==2.11.0+cu128",
+    "triton-windows==3.6.0.post26"
+  ],
+  "name": "continuum-nvfp4",
+  "python": "3.12.14",
+  "runs": [
+    {
+      "backend": "triton",
+      "counts": {
+        "bounded": 1365,
+        "empty": 3,
+        "exact": 12285,
+        "graph_replays": 3
+      },
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "installed": true,
+      "max_bound_ratio": 0.021219327873210472,
+      "mode": "normal",
+      "packed_oracle_equal": true,
+      "torch": "2.11.0+cu128",
+      "version": "0.24.0rc1"
+    },
+    {
+      "backend": "triton",
+      "counts": {
+        "bounded": 1365,
+        "empty": 3,
+        "exact": 12285,
+        "graph_replays": 3
+      },
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "installed": true,
+      "max_bound_ratio": 0.021219327873210472,
+      "mode": "optimized",
+      "packed_oracle_equal": true,
+      "torch": "2.11.0+cu128",
+      "version": "0.24.0rc1"
+    }
+  ],
+  "system": "Windows",
+  "version": "0.24.0rc1",
+  "wheel": "continuum_nvfp4-0.24.0rc1-py3-none-any.whl",
+  "wheel_sha256": "6fddacc91efd56622ab239237c8a512cc0e3ad16548fa8f39e3b993a37311d92"
+}

@@ -1,0 +1,127 @@
+{
+  "domains": {
+    "held_mpl": {
+      "held_out": 4096,
+      "novel_context": 2552,
+      "seen_context": 1544,
+      "sha256": "c94ba76d564e6bc83e40157d9e8b4b3ba117ca19d48a53e7567aa2602cfa0007",
+      "unigram_bpc": 4.4779793491498765
+    },
+    "held_numpy": {
+      "held_out": 4096,
+      "novel_context": 3003,
+      "seen_context": 1093,
+      "sha256": "4361389fec744864cf41b976233a480581e5e7f26c375352b22be0d6a5ce695f",
+      "unigram_bpc": 4.646824330818204
+    }
+  },
+  "fit": {
+    "models": {
+      "compact": {
+        "loss_first16": 3.0067238062620163,
+        "loss_last16": 1.772363007068634,
+        "parameter_count": 3173632,
+        "sha256": "4f1e1a2d39b445325fbe4178e863c81b82874991c70e45be87b136648a451fe8"
+      },
+      "wide": {
+        "loss_first16": 2.9569301158189774,
+        "loss_last16": 1.7454102039337158,
+        "parameter_count": 5280000,
+        "sha256": "ef98a43f262d4104934f4c23f75191e1791e2567e374b063c5be76fb568879d9"
+      }
+    },
+    "plan": "f5188bbec2df2454dc2117c95922d013f4d80c5085d27c061c01afab260ef8bb",
+    "samples": "9e778c78d6a44394dbd5787fe1a542377e64b86274af2aed13af826a1624ee99"
+  },
+  "models": {
+    "compact": {
+      "reference": [
+        {
+          "held_mpl": {
+            "bits": 11296.442697295523,
+            "correct": 2148,
+            "novel_bits": 8276.790810437447,
+            "novel_correct": 1074
+          },
+          "held_numpy": {
+            "bits": 13679.779676433001,
+            "correct": 1830,
+            "novel_bits": 11183.790298885137,
+            "novel_correct": 1115
+          }
+        },
+        {
+          "held_mpl": {
+            "bits": 11304.90725644535,
+            "correct": 2139,
+            "novel_bits": 8281.310365297248,
+            "novel_correct": 1065
+          },
+          "held_numpy": {
+            "bits": 13676.320504552683,
+            "correct": 1831,
+            "novel_bits": 11179.7924339239,
+            "novel_correct": 1116
+          }
+        }
+      ],
+      "wire": [
+        {
+          "bytes": 1327108,
+          "decoded": "34274890ad5a35ec214d5cdf44bc404a4fae6bbf619dc0ae3bb617548e47970e",
+          "wire": "27e575e0be4603d8f0b588a0043b9fa3fc4be9fae3774be041cdcff89400a3fe"
+        },
+        {
+          "bytes": 442372,
+          "decoded": "208e18cf1e3c1817ff6e3de08bf20ac520290972eeaf64cf14cb737cbe188dfe",
+          "wire": "2df332b2804d4796db3b9ed88cfd6492eca8463ce0dcaa2ab29051fd0612a35d"
+        }
+      ]
+    },
+    "wide": {
+      "reference": [
+        {
+          "held_mpl": {
+            "bits": 11109.714127746443,
+            "correct": 2166,
+            "novel_bits": 8137.532801469213,
+            "novel_correct": 1096
+          },
+          "held_numpy": {
+            "bits": 13616.123354890595,
+            "correct": 1873,
+            "novel_bits": 11146.096077573759,
+            "novel_correct": 1156
+          }
+        },
+        {
+          "held_mpl": {
+            "bits": 11103.53299275499,
+            "correct": 2169,
+            "novel_bits": 8133.327534788501,
+            "novel_correct": 1098
+          },
+          "held_numpy": {
+            "bits": 13599.179328716224,
+            "correct": 1874,
+            "novel_bits": 11130.78117230436,
+            "novel_correct": 1160
+          }
+        }
+      ],
+      "wire": [
+        {
+          "bytes": 2359300,
+          "decoded": "5fa45a5aef1808f68c0ce44b606eaa3071605103da8f064254ee0e3f1be7e5d0",
+          "wire": "5fc44649a35d239e665597bdd10415fcadc917a2b54a31685609e51d513d7c60"
+        },
+        {
+          "bytes": 589828,
+          "decoded": "9efa83200204bff8c9e10d5ed5edbe4b03c7d3f55eea59ec08f47eed6f4fe10c",
+          "wire": "6b7b872e81d206526250db3d7f480601b0b4a7a6ea7c809ecd60829a7a736926"
+        }
+      ]
+    }
+  },
+  "plan": "f5188bbec2df2454dc2117c95922d013f4d80c5085d27c061c01afab260ef8bb"
+}

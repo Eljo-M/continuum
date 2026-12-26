@@ -1,0 +1,18 @@
+{
+  "OPERATIONS.md": "8b66c5f01282055d05687ea5c6556bc551775d2fc6acfd3ae06f510733ef8f08",
+  "README.md": "4746bc919392b2791251a9c673b376171f6db20a168cb23af5f56ca0f585cd1b",
+  "check_release.py": "fb9a2024041dd81978a74a8c6d66fd72a63cc5308ea7191dc3005a35e493053c",
+  "evidence/cpu.json": "667fd06bfa9d1948873628559d8ed4dbc0c12966a61cb7da70794e2c4706866c",
+  "evidence/cuda.json": "7d8f7923b3ea03add28a577405a12a30e0a5db8c776ce989b120d77478c96c65",
+  "origin.json": "d389237bc7058a577655590e5630e279e7b6599c893fe3f35078cf0bde291f9b",
+  "pyproject.toml": "4ff958eeb007ef9c4571cf5f69e3179bead09eb13b2dcb3b29231810c96165f6",
+  "replay.py": "12a85341b6d7919e551167b0d79ebdfe0e4f5a87e6a3ce44894b428ad4712fb8",
+  "src/continuum_nvfp4/__init__.py": "5f92666ff804ba9a87af956694c1a654546ed42cbb5cb93523e24215f447d7ba",
+  "src/continuum_nvfp4/_prepared.py": "881cba9a813fb4fcc3de0ce75cd495d2821768d09b06b8668685d7550bf82198",
+  "src/continuum_nvfp4/_wire.py": "1583454a53510abfa1be93bc06971fbae2f8c3143038d4ba5e680a21a5175ecd",
+  "src/continuum_nvfp4/_worker.py": "2aa3dde8dd2b647071e846c2e18b42ee0eae141959a1fbaa7a36fea8f1bd18d9",
+  "src/continuum_nvfp4/host.py": "74b51322e4aaa0664dd691980627489b4287a44c2e398c0daa997a9caa6678e2",
+  "tests/cuda.py": "59a06bbfae5f5aba5d12c841c5da8865c5021369d9dbb51b38e713eee8323b0b",
+  "tests/installed.py": "216d32b94ff0af71921cbc94ebe1ddfe746bd9743616ebbd74993af977635f6b",
+  "tests/oracle.py": "7488ee2eaebe2e3bc20a79a858c115457d57b1c4bff92a5924ea3b98dd5f4782"
+}

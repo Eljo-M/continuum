@@ -1,0 +1,58 @@
+{
+  "id": "continuum-terrain-01",
+  "task": "Predict 4 by 4 unobserved interior elevations from a 5 by 5 grid of anchors in disjoint 9 by 9 patches.",
+  "source": {
+    "distribution": "matplotlib",
+    "version": "3.11.2",
+    "member": "matplotlib/mpl-data/sample_data/jacksboro_fault_dem.npz",
+    "sha256": "d493f50a33e82a4420494c54d1fca1539d177bdc27ab190bc5fe6e92f62fb637",
+    "key": "elevation",
+    "dtype": "<i2",
+    "shape": [344, 403]
+  },
+  "split": {
+    "rows": 38,
+    "columns": 44,
+    "tile_size": 9,
+    "train_columns": [0, 33],
+    "buffer_columns": [33, 34],
+    "test_columns": [34, 44],
+    "anchors": [0, 2, 4, 6, 8],
+    "targets": [1, 3, 5, 7],
+    "test_bands_rows": [[0, 8], [8, 16], [16, 24], [24, 32], [32, 38]]
+  },
+  "model": {
+    "kind": "One pooled 25 to 16 linear ridge residual on patch-centered anchors, added to the four-corner mean at each cell.",
+    "lambda": "0.02 * trace(X.T @ X) / 25",
+    "training": "One NumPy float64 solve on training patches only. Round the resulting weight once to FP32. No bias, development selection, tuning or test-time adaptation.",
+    "packing": "Standard CONTINUUM pack_nvfp4 with the existing PreparedWeight Triton IEEE kernel.",
+    "reference": "Independent NumPy FP64 prediction from actual FP32 or scalar-decoded packed weights. Include the four-corner baseline."
+  },
+  "measurement": {
+    "routes": ["cpu_fp32", "cuda_fp32", "cuda_packed"],
+    "query": "All 380 held-out patches (6080 output cells) as an ordinary contiguous CPU int16 anchor tensor. Include placement, conversion, centering, four-corner interpolation, residual product, addition and contiguous CPU FP32 result. CUDA synchronized before and after each call. CPU uses one Torch intra-op and one inter-op thread.",
+    "excluded": "Dataset loading, tile selection, fitting, plan preparation, initial compilation, warmup, correctness checks and metric scoring.",
+    "warmup_per_route": 8,
+    "schedule": "All six permutations of three routes in lexicographic index order, repeated five times. One wall-clock query per route per permutation. Median duration gives throughput. P95 is the ceiling order statistic.",
+    "cycles": 5,
+    "per_route_samples": 30,
+    "clock": "perf_counter_ns"
+  },
+  "gates": {
+    "max_packed_rmse_ratio_vs_cuda_fp32": 1.02,
+    "max_packed_rmse_ratio_vs_four_corner": 1.05,
+    "min_packed_fraction_within_5_minus_cuda_fp32": -0.01,
+    "max_abs_prediction_error_vs_decoded_reference": 0.002,
+    "min_packed_median_cells_per_second": 1520000,
+    "min_packed_median_rate_ratio_vs_cuda_fp32": 0.25,
+    "speedup_claim_requires": "Both paired FP32 median rates lower than packed and at least 24 of 30 paired wins against each. Single host only."
+  },
+  "controls": [
+    "Reject overlap of train and test footprints and use of the one-column buffer.",
+    "Reject an altered data fingerprint and nonmatching plan.",
+    "Reject a one-unit prediction change against the decoded reference.",
+    "Roll predictions 190 patches along the row-major patch axis. Require RMSE greater than twice the four-corner baseline.",
+    "Reject a synthetic one-second query median on throughput."
+  ],
+  "reporting": "All registered routes and gates are reported including failures. The five fixed geographic bands describe heterogeneity. No independence, population interval, native FP4 execution, model generalization or causal speedup claim."
+}

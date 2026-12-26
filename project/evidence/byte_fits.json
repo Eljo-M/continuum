@@ -1,0 +1,38 @@
+{
+  "normal": {
+    "models": {
+      "compact": {
+        "loss_first16": 3.0067238062620163,
+        "loss_last16": 1.772363007068634,
+        "parameter_count": 3173632,
+        "sha256": "4f1e1a2d39b445325fbe4178e863c81b82874991c70e45be87b136648a451fe8"
+      },
+      "wide": {
+        "loss_first16": 2.9569301158189774,
+        "loss_last16": 1.7454102039337158,
+        "parameter_count": 5280000,
+        "sha256": "ef98a43f262d4104934f4c23f75191e1791e2567e374b063c5be76fb568879d9"
+      }
+    },
+    "plan": "f5188bbec2df2454dc2117c95922d013f4d80c5085d27c061c01afab260ef8bb",
+    "samples": "9e778c78d6a44394dbd5787fe1a542377e64b86274af2aed13af826a1624ee99"
+  },
+  "optimized": {
+    "models": {
+      "compact": {
+        "loss_first16": 3.0067238062620163,
+        "loss_last16": 1.772363007068634,
+        "parameter_count": 3173632,
+        "sha256": "4f1e1a2d39b445325fbe4178e863c81b82874991c70e45be87b136648a451fe8"
+      },
+      "wide": {
+        "loss_first16": 2.9569301158189774,
+        "loss_last16": 1.7454102039337158,
+        "parameter_count": 5280000,
+        "sha256": "ef98a43f262d4104934f4c23f75191e1791e2567e374b063c5be76fb568879d9"
+      }
+    },
+    "plan": "f5188bbec2df2454dc2117c95922d013f4d80c5085d27c061c01afab260ef8bb",
+    "samples": "9e778c78d6a44394dbd5787fe1a542377e64b86274af2aed13af826a1624ee99"
+  }
+}
